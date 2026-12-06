@@ -67,14 +67,14 @@ const projects = [
 
   {
     id: "moneris-checkout-lab",
-    title: "Moneris Checkout Integration Lab",
+    title: "Moneris Payments Lab",
     category: "Fintech & Payments",
     status: "Live project",
     year: "2026",
     featured: false,
     source: "Independent Fintech Lab",
-    summary: "A QA-focused Moneris Checkout toolkit combining preload JSON generation, a customer-facing hosted checkout demo, and a secure serverless backend.",
-    tags: ["Moneris Checkout", "JavaScript", "JSON", "Cloudflare Workers", "Payments"],
+    summary: "A hub for Moneris testing tools: Checkout, JSON Builder, KONEK wallet, and direct Create Payment purchases.",
+    tags: ["Moneris API", "KONEK", "Checkout", "Cloudflare Workers", "Payments"],
     problem: "Testing hosted checkout flows requires both a clear way to build preload requests and a secure way to launch real QA checkout instances without exposing merchant credentials in the browser.",
     built: "One project containing a preload JSON builder, a customer QA checkout flow, and a Cloudflare Worker that performs server-to-server preload and receipt calls while keeping Moneris credentials in secrets.",
     decisions: [
@@ -86,7 +86,7 @@ const projects = [
     lessons: "The project demonstrates how a hosted payment integration crosses frontend, backend, security, CORS, deployment, and gateway boundaries while still keeping each layer simple enough to inspect.",
     github: "https://github.com/WrittenByD/writtenbyd-portfolio",
     demo: "moneris/",
-    demoLabel: "Open project →"
+    demoLabel: "Explore Moneris Labs →"
   },
 
 ];
