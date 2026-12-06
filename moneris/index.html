@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0d12">
+  <meta name="description" content="WrittenByD Moneris Labs: hosted checkout, JSON builder, KONEK wallet, and direct Create Payment QA tools.">
+  <title>Moneris Labs | WrittenByD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .labs-main{width:min(1120px,calc(100% - 36px));margin:auto;padding:82px 0 110px}
+    .labs-intro{max-width:800px;margin-bottom:48px}
+    .labs-intro h1{font-size:clamp(2.8rem,7vw,5.5rem);line-height:1.02;margin:0 0 23px}
+    .labs-intro h1 span{color:var(--accent)}
+    .labs-intro>p:not(.eyebrow){color:var(--muted);font-size:1.1rem;max-width:680px}
+    .lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .lab-card{border:1px solid var(--line);border-radius:18px;background:linear-gradient(150deg,#151d2a,#0f141e);padding:30px;display:flex;flex-direction:column;gap:13px;min-height:290px}
+    .lab-card:hover{border-color:#726032}
+    .lab-meta{font-family:"DM Mono",monospace;font-size:.73rem;letter-spacing:.08em;color:var(--accent);text-transform:uppercase}
+    .lab-card h2{font-size:1.55rem;letter-spacing:-.03em;margin:0}
+    .lab-card p{color:var(--muted);margin:0;flex:1}
+    .lab-card a{align-self:flex-start}
+    .lab-note{padding:20px 23px;border:1px solid var(--line);border-radius:12px;color:var(--muted);margin-top:28px;font-size:.92rem}
+    .labs-breadcrumb{margin-bottom:30px;color:var(--muted);font-size:.85rem}
+    .labs-breadcrumb a:hover{color:var(--accent)}
+    @media(max-width:700px){.labs-main{padding:48px 0 75px}.lab-grid{grid-template-columns:1fr}.lab-card{padding:23px;min-height:245px}.site-header{flex-wrap:wrap;gap:12px}}
+  </style>
+</head>
+<body>
+<div class="site-shell">
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="WrittenByD home"><span class="brand-mark">D</span><span>WrittenByD</span></a>
+    <nav class="site-nav" aria-label="Moneris navigation">
+      <a href="../index.html#projects">Portfolio projects</a>
+      <a href="../index.html">Home</a>
+    </nav>
+  </header>
+  <main class="labs-main">
+    <div class="labs-breadcrumb"><a href="../index.html">WrittenByD</a> / Moneris Labs</div>
+    <section class="labs-intro">
+      <p class="eyebrow">PAYMENTS / INTEGRATION LAB</p>
+      <h1>Moneris <span>Labs.</span></h1>
+      <p>A collection of hands-on payment integration tools: JSON construction, hosted checkout, direct card purchases, and KONEK wallet testing.</p>
+    </section>
+    <section class="lab-grid" aria-label="Moneris testing tools">
+      <article class="lab-card">
+        <span class="lab-meta">01 / Hosted checkout</span>
+        <h2>Moneris Checkout</h2>
+        <p>Open the existing Checkout lab to launch the QA payment experience and explore its tools.</p>
+        <a class="button button-primary" href="../moneris-checkout/">Open Checkout Lab →</a>
+      </article>
+      <article class="lab-card">
+        <span class="lab-meta">02 / Request builder</span>
+        <h2>Checkout JSON Builder</h2>
+        <p>Construct and inspect Moneris Checkout preload JSON without sending a payment request.</p>
+        <a class="button button-primary" href="../moneris-checkout/json-builder.html">Open JSON Builder →</a>
+      </article>
+      <article class="lab-card">
+        <span class="lab-meta">03 / KONEK · QA</span>
+        <h2>KONEK Wallet Checkout</h2>
+        <p>Start a KONEK sandbox consent and payment flow. This integration is still being validated.</p>
+        <a class="button button-primary" href="https://writtenbyd-konek-checkout.johndouglasmcgregor11.workers.dev/" rel="noopener">Open KONEK Test →</a>
+      </article>
+      <article class="lab-card">
+        <span class="lab-meta">04 / Unified API · QA</span>
+        <h2>Direct Create Payment</h2>
+        <p>Run a direct card purchase using permitted sandbox test credentials and inspect the Moneris API response.</p>
+        <a class="button button-primary" href="https://writtenbyd-konek-checkout.johndouglasmcgregor11.workers.dev/card-payment/" rel="noopener">Open Card Payment Test →</a>
+      </article>
+    </section>
+    <p class="lab-note"><strong>Testing environment:</strong> Wallet and direct-card tools use the Moneris QA environment. Use test payment information only; never enter a real card number or CVV into these demos.</p>
+  </main>
+  <footer class="site-footer"><div><span class="brand-mark">D</span><p>WrittenByD — built one system at a time.</p></div><div class="footer-links"><a href="../index.html">Back to portfolio ↑</a></div></footer>
+</div>
+</body>
+</html>
