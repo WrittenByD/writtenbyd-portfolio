@@ -85,7 +85,7 @@ const projects = [
     ],
     lessons: "The project demonstrates how a hosted payment integration crosses frontend, backend, security, CORS, deployment, and gateway boundaries while still keeping each layer simple enough to inspect.",
     github: "https://github.com/WrittenByD/writtenbyd-portfolio",
-    demo: "moneris-checkout/",
+    demo: "moneris/",
     demoLabel: "Open project →"
   },
 
